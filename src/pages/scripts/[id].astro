@@ -46,7 +46,6 @@ const hosts = allHosts.filter((h) => d.hosts.includes(h.id));
             {d.roles && <div><dt>角色配置</dt><dd>{d.roles}</dd></div>}
             {d.genderAdvice && <div><dt>玩家性別建議</dt><dd>{d.genderAdvice}</dd></div>}
             {d.difficulty && <div><dt>推理難度</dt><dd class="stars">{'★'.repeat(d.difficulty)}{'☆'.repeat(5 - d.difficulty)}</dd></div>}
-            {site.showPrice && d.price && <div><dt>價格</dt><dd>{d.price}</dd></div>}
             {d.series && <div><dt>系列</dt><dd>{d.series}</dd></div>}
             {d.author && <div><dt>作者</dt><dd>{d.author}</dd></div>}
           </dl>
@@ -54,6 +53,15 @@ const hosts = allHosts.filter((h) => d.hosts.includes(h.id));
             <div class="features"><span class="label">特色</span>{d.features.map((f) => <span class="feature">{f}</span>)}</div>
           )}
           {d.adapted && <p class="meta">＊本劇本已完成繁體中文化編排。</p>}
+
+          <!-- 費用：主持服務費、劇本呈現費（site.ts 的 showPrice 為 true 且至少填一項時顯示） -->
+          {site.showPrice && (d.hostFee || d.presentationFee) && (
+            <dl class="fees">
+              <dt class="fees-title">費用</dt>
+              {d.hostFee && <div><dt>主持服務費</dt><dd>{d.hostFee}</dd></div>}
+              {d.presentationFee && <div><dt>劇本呈現費</dt><dd>{d.presentationFee}</dd></div>}
+            </dl>
+          )}
 
           <div class="cta">
             {d.status === '上架中' && d.bookable
@@ -124,6 +132,12 @@ const hosts = allHosts.filter((h) => d.hosts.includes(h.id));
   .label { color: var(--text-dim); font-size: 0.85rem; margin-right: 4px; }
   .feature { padding: 3px 12px; border-radius: 999px; background: var(--navy); color: #f4efe5; font-size: 0.85rem; }
   .meta { color: var(--text-dim); font-size: 0.85rem; margin: 0; }
+  .fees { margin: 16px 0 0; padding: 14px 18px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 0 10px 10px 0; background: var(--bg-card); display: grid; gap: 6px; }
+  .fees-title { font-family: var(--serif); font-weight: 600; font-size: 1.05rem; color: var(--text); margin-bottom: 2px; }
+  .fees div { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px dashed var(--line); padding-bottom: 6px; }
+  .fees div:last-child { border-bottom: 0; padding-bottom: 0; }
+  .fees div dt { color: var(--text-dim); }
+  .fees div dd { margin: 0; font-weight: 600; text-align: right; }
   .cta { margin-top: 24px; }
 
   .sections { display: grid; gap: 28px; margin-top: 48px; max-width: 760px; }

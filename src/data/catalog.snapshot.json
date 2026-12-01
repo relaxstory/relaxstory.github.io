@@ -33,7 +33,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "tongliu-hewu",
@@ -67,7 +69,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "yaomo-guiguai",
@@ -101,7 +105,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "zuolao-chaonengzhe",
@@ -135,7 +141,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "diesu",
@@ -176,7 +184,9 @@
       ],
       "experience": "新手可",
       "reading_load": "6000字／共同資訊多",
-      "curator_note": "平行時空的設定雖然已經在許多故事中被使用了，但這種命運的交錯感依然讓人難忘呢……"
+      "curator_note": "平行時空的設定雖然已經在許多故事中被使用了，但這種命運的交錯感依然讓人難忘呢……",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "half-world-deduction",
@@ -210,7 +220,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "toudeng-wanjia",
@@ -244,7 +256,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "taiwu",
@@ -277,7 +291,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "xiakehou",
@@ -311,7 +327,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "jiaojiao-zhongxue",
@@ -345,7 +363,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "weida-de-yisheng",
@@ -379,7 +399,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "wo-chaoneng-tuili",
@@ -413,7 +435,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "chao-wunao-guiji",
@@ -447,7 +471,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "huiyi-mengyou-zhinan",
@@ -481,7 +507,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "weiwen-geming",
@@ -514,7 +542,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "toto-migong",
@@ -548,7 +578,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "baiwuyu-guaitan",
@@ -582,7 +614,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "hutu-xiongshou",
@@ -616,7 +650,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     },
     {
       "id": "yeying-buceng-anmian",
@@ -650,7 +686,9 @@
       "suits": [],
       "experience": "",
       "reading_load": "",
-      "curator_note": ""
+      "curator_note": "",
+      "host_fee": "",
+      "presentation_fee": ""
     }
   ]
 }

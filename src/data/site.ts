@@ -12,7 +12,8 @@ export const site = {
     '「玩家性別建議」係依角色間之情感線或與 NPC 之互動需求，所建議之最低性別組成。',
     '本工作室劇本均秉持性別友善原則，不限制玩家性別組成，全女、全男皆歡迎參與；是否適合反串，請參考各劇本的「可反串」標籤。',
   ],
-  // 是否在網站上顯示劇本價格（true = 顯示）。價格填在各劇本檔的 price 欄位。
+  // 是否在劇本詳細頁顯示「費用」（true = 顯示）。
+  // 金額填在預約系統試算表 scripts 分頁的 host_fee（主持服務費）、presentation_fee（劇本呈現費）。
   showPrice: false,
   contacts: [
     { label: 'Instagram', text: '@kac_larpgm', url: 'https://www.instagram.com/kac_larpgm/' },

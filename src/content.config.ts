@@ -31,6 +31,8 @@ const scripts = defineCollection({
     experience: z.string().optional(),           // 經驗需求
     readingLoad: z.string().optional(),          // 閱讀量
     curatorNote: z.string().optional(),          // 館長筆記
+    hostFee: z.string().optional(),              // 主持服務費（顯示與否由 site.ts 的 showPrice 控制）
+    presentationFee: z.string().optional(),      // 劇本呈現費
   }),
 });
 
