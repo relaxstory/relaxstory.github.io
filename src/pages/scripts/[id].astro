@@ -47,7 +47,7 @@ const hosts = allHosts.filter((h) => d.hosts.includes(h.id));
             {d.genderAdvice && <div><dt>玩家性別建議</dt><dd>{d.genderAdvice}</dd></div>}
             {d.difficulty && <div><dt>推理難度</dt><dd class="stars">{'★'.repeat(d.difficulty)}{'☆'.repeat(5 - d.difficulty)}</dd></div>}
             {d.series && <div><dt>系列</dt><dd>{d.series}</dd></div>}
-            {d.author && <div><dt>作者</dt><dd>{d.author}</dd></div>}
+            {d.author && <div class="wide"><dt>作者</dt><dd>{d.author}</dd></div>}
           </dl>
           {d.features.length > 0 && (
             <div class="features"><span class="label">特色</span>{d.features.map((f) => <span class="feature">{f}</span>)}</div>
@@ -127,7 +127,8 @@ const hosts = allHosts.filter((h) => d.hosts.includes(h.id));
     margin: 24px 0 12px; padding: 18px 20px; background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius);
   }
   .facts dt { color: var(--text-dim); font-size: 0.82rem; }
-  .facts dd { margin: 0; font-weight: 600; }
+  .facts dd { margin: 0; font-weight: 600; white-space: pre-line; } /* 試算表儲存格內的換行照樣換行 */
+  .facts .wide { grid-column: 1 / -1; }
   .features { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 4px 0 10px; }
   .label { color: var(--text-dim); font-size: 0.85rem; margin-right: 4px; }
   .feature { padding: 3px 12px; border-radius: 999px; background: var(--navy); color: #f4efe5; font-size: 0.85rem; }
@@ -159,7 +160,7 @@ const hosts = allHosts.filter((h) => d.hosts.includes(h.id));
   .guide dl { margin: 0; display: grid; gap: 10px; }
   .guide dl div { display: grid; grid-template-columns: 4.5em 1fr; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
   .guide dt { color: var(--accent-text); letter-spacing: 0.1em; }
-  .guide dd { margin: 0; display: flex; flex-direction: column; gap: 2px; }
+  .guide dd { margin: 0; display: flex; flex-direction: column; gap: 2px; white-space: pre-line; }
 
   .hosts ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 12px; }
   .hosts li { padding: 10px 16px; border: 1px solid var(--line); border-radius: 10px; display: flex; flex-direction: column; background: var(--bg-card); }
