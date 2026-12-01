@@ -45,7 +45,7 @@ Re:LAX Story Lab（雷凱斯故事實驗室）劇本殺工作室官網。Astro �
 
 ```bash
 npm ci
-npm run build      # 應產生 12 頁左右；雲端環境連不到 Apps Script，會出現「改用 snapshot」的 warning，屬正常
+npm run build      # 應產生約 25 頁（依劇本數量）；雲端環境連不到 Apps Script，會出現「改用 snapshot」的 warning，屬正常
 npm run preview    # http://localhost:4321/
 ```
 
