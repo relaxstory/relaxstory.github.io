@@ -22,6 +22,7 @@ Re:LAX Story Lab（雷凱斯故事實驗室）劇本殺工作室官網。Astro �
 | 店名、標語、聯絡方式、預約連結、劇本頁說明、費用顯示開關（`showPrice`，目前 false；金額在試算表 `host_fee` 主持服務費、`presentation_fee` 劇本呈現費） | `src/data/site.ts` |
 | 劇本 | **預約系統試算表 `scripts` 分頁**（改完按試算表選單「Re:LAX → 🔄 更新官網」，或等每日 04:13 自動更新）；網站欄位對應在 `src/lib/catalogLoader.ts` |
 | 主持人 | `src/content/hosts/*.md`（`kaike` 凱克、`daidai` 玳玳、`zhizhi` 芝芝） |
+| 主持人頭像 | `src/assets/hosts/<主持人代號>.(jpg|png|webp)`（自動裁圓、壓縮；沒有照片顯示名字第一個字） |
 | 關於我們 | `src/content/about.md`（簡易符號標記，規則寫在檔案開頭；解析器 `src/lib/parseAbout.ts`） |
 | 首頁工作室理念 | `src/pages/index.astro` |
 | 劇本封面 | `src/assets/covers/<劇本 id>.(jpg|png|webp)`（說明見該資料夾的 README；沒有封面時顯示預設封面） |

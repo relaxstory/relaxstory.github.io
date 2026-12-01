@@ -48,7 +48,7 @@ const hosts = defineCollection({
     genres: z.array(z.string()).default([]),   // 擅長劇本類型
     remarkLabel: z.string().default('館長評語'),
     remark: z.string().optional(),          // 館長評語（不用加引號）
-    avatar: z.string().optional(),          // 照片：放在 public/hosts/，填 /hosts/檔名.jpg
+    avatar: z.string().optional(),          // （舊用法，可不填）照片請放 src/assets/hosts/<代號>.jpg，會自動顯示
     order: z.number().default(99),          // 排序，數字小的在前
   }),
 });
