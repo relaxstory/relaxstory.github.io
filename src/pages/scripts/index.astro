@@ -3,8 +3,10 @@ import Base from '../../layouts/Base.astro';
 import ScriptCard from '../../components/ScriptCard.astro';
 import { getCollection } from 'astro:content';
 
+const rank = (order: number) => (order >= 999 ? -Infinity : order);
 const scripts = (await getCollection('scripts', (s) => s.data.status !== '已下架'))
-  .sort((a, b) => a.data.order - b.data.order);
+  // sort_order 大的排前面（新劇本通常編號較大）；沒填 sort_order（預設 999）的排最後
+  .sort((a, b) => rank(b.data.order) - rank(a.data.order));
 ---
 <Base title="劇本總覽" description="Re:LAX Story Lab 所有上架與即將推出的劇本殺劇本。">
   <section class="section">
