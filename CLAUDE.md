@@ -1,5 +1,7 @@
 # CLAUDE.md — 官網（relaxstory/relaxstory.github.io）
 
+**接續工作請先讀 `relaxstory/booking` 的 `docs/session-handoff.md`（目前進度、待辦、與店主合作方式）。**
+
 Re:LAX Story Lab（雷凱斯故事實驗室）劇本殺工作室官網。Astro 靜態網站，push 到 `main` 後由 GitHub Actions 部署到 https://relaxstory.github.io/ 。
 
 ## 兩個 repo 的關係
