@@ -35,7 +35,34 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": [
+        {
+          "order": 1,
+          "name": "外鄉人",
+          "description": ""
+        },
+        {
+          "order": 2,
+          "name": "歸鄉人",
+          "description": ""
+        },
+        {
+          "order": 3,
+          "name": "村醫",
+          "description": ""
+        },
+        {
+          "order": 4,
+          "name": "村警",
+          "description": ""
+        },
+        {
+          "order": 5,
+          "name": "村花",
+          "description": ""
+        }
+      ]
     },
     {
       "id": "tongliu-hewu",
@@ -71,7 +98,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "yaomo-guiguai",
@@ -107,7 +135,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "zuolao-chaonengzhe",
@@ -143,7 +172,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "diesu",
@@ -186,7 +216,8 @@
       "reading_load": "6000字／共同資訊多",
       "curator_note": "平行時空的設定雖然已經在許多故事中被使用了，但這種命運的交錯感依然讓人難忘呢……",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "half-world-deduction",
@@ -222,7 +253,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "toudeng-wanjia",
@@ -258,7 +290,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "taiwu",
@@ -293,7 +326,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "xiakehou",
@@ -329,7 +363,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "jiaojiao-zhongxue",
@@ -365,7 +400,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "weida-de-yisheng",
@@ -401,7 +437,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "wo-chaoneng-tuili",
@@ -437,7 +474,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "chao-wunao-guiji",
@@ -473,7 +511,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "huiyi-mengyou-zhinan",
@@ -509,7 +548,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "weiwen-geming",
@@ -544,7 +584,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "toto-migong",
@@ -580,7 +621,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "baiwuyu-guaitan",
@@ -616,7 +658,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "hutu-xiongshou",
@@ -652,7 +695,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     },
     {
       "id": "yeying-buceng-anmian",
@@ -688,7 +732,8 @@
       "reading_load": "",
       "curator_note": "",
       "host_fee": "",
-      "presentation_fee": ""
+      "presentation_fee": "",
+      "characters": []
     }
   ]
 }

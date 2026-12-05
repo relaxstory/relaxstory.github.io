@@ -33,6 +33,8 @@ const scripts = defineCollection({
     curatorNote: z.string().optional(),          // 館長筆記
     hostFee: z.string().optional(),              // 主持服務費（顯示與否由 site.ts 的 showPrice 控制）
     presentationFee: z.string().optional(),      // 劇本呈現費
+    // 角色簡介（試算表 characters 分頁）；order 也是角色圖檔名：src/assets/characters/<劇本 id>/<order>.jpg
+    characters: z.array(z.object({ order: z.number(), name: z.string(), description: z.string() })).default([]),
   }),
 });
 

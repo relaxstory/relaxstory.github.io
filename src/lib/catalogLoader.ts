@@ -37,6 +37,8 @@ interface CatalogScript {
   curator_note?: string;
   host_fee?: string;
   presentation_fee?: string;
+  /** 角色簡介（試算表 characters 分頁，已依 order 排序、最多 7 位） */
+  characters?: { order: number | null; name: string; description: string }[];
 }
 
 /** 「1女1男」→「1 女 1 男」 */
@@ -86,6 +88,7 @@ function toEntry(s: CatalogScript) {
     curatorNote: s.curator_note || undefined,
     hostFee: s.host_fee || undefined,
     presentationFee: s.presentation_fee || undefined,
+    characters: (s.characters ?? []).map((c, i) => ({ order: c.order ?? i + 1, name: c.name, description: c.description })),
   };
 }
 

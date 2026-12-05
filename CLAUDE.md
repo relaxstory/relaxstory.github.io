@@ -28,6 +28,8 @@ Re:LAX Story Lab（雷凱斯故事實驗室）劇本殺工作室官網。Astro �
 | 關於我們 | `src/content/about.md`（簡易符號標記，規則寫在檔案開頭；解析器 `src/lib/parseAbout.ts`） |
 | 首頁工作室理念 | `src/pages/index.astro` |
 | 劇本封面 | `src/assets/covers/<劇本 id>.(jpg|png|webp)`（說明見該資料夾的 README；沒有封面時顯示預設封面） |
+| 角色簡介（詳細頁，最多 7 位） | **預約系統試算表 `characters` 分頁**（`script_id`、`order`、`name`、`description`，一列一個角色） |
+| 角色圖 | `src/assets/characters/<劇本 id>/<order>.(jpg|png|webp)`（自動裁圓；沒有圖顯示名字第一個字；說明見該資料夾的 README） |
 | Logo、favicon | `public/brand/`、`public/favicon.png` |
 
 - 劇本內容由店主在試算表填寫；試算表沒有的資訊（價格、難度、介紹）不要自己編，先問使用者。
