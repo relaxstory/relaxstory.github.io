@@ -110,6 +110,7 @@ export function catalogLoader(): Loader {
         scripts = await fetchCatalog();
         logger.info(`已從試算表讀取 ${scripts.length} 部劇本`);
         // 檢查用：有填玩家性別建議（非「不限」）的劇本數
+        logger.info(`有角色簡介的劇本：${scripts.filter((x) => x.characters?.length).map((x) => `${x.id}（${x.characters!.length} 位）`).join('、') || '無'}`);
         logger.info(`玩家性別建議有指定的劇本：${scripts.filter((x) => x.gender_advice && x.gender_advice !== '不限').length} 部`);
       } catch (err) {
         const msg = `讀不到試算表劇本目錄（${(err as Error).message}），改用 src/data/catalog.snapshot.json`;
