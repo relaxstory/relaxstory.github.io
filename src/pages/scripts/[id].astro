@@ -25,7 +25,7 @@ const guide = [
 const allHosts = await getCollection('hosts');
 const hosts = allHosts.filter((h) => d.hosts.includes(h.id));
 ---
-<Base title={d.title} description={`${d.tagline}｜${d.players}・${d.duration}`}>
+<Base title={d.title} description={[d.tagline, [d.players, d.duration].filter(Boolean).join('・')].filter(Boolean).join('｜')}>
   <article class="section">
     <div class="container detail">
       <a href="/scripts/" class="back">← 劇本總覽</a>
@@ -43,8 +43,8 @@ const hosts = allHosts.filter((h) => d.hosts.includes(h.id));
           <p class="tagline">{d.tagline}</p>
 
           <dl class="facts">
-            <div><dt>人數</dt><dd>{d.players}</dd></div>
-            <div><dt>平均時長</dt><dd>{d.duration}</dd></div>
+            {d.players && <div><dt>人數</dt><dd>{d.players}</dd></div>}
+            {d.duration && <div><dt>平均時長</dt><dd>{d.duration}</dd></div>}
             {d.roles && <div><dt>角色配置</dt><dd>{d.roles}</dd></div>}
             {d.genderAdvice && <div><dt>玩家性別建議</dt><dd>{d.genderAdvice}</dd></div>}
             {d.difficulty && <div><dt>推理難度</dt><dd class="stars">{'★'.repeat(d.difficulty)}{'☆'.repeat(5 - d.difficulty)}</dd></div>}

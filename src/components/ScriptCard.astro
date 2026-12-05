@@ -16,8 +16,8 @@ const d = script.data;
     <h3>{d.title}</h3>
     <p class="tagline">{d.tagline}</p>
     <dl>
-      <div><dt>人數</dt><dd>{d.players}{d.roles && d.roles !== '不限' && <span class="dim nowrap">（{d.roles}）</span>}</dd></div>
-      <div><dt>時長</dt><dd>{d.duration}</dd></div>
+      {d.players && <div><dt>人數</dt><dd>{d.players}{d.roles && d.roles !== '不限' && <span class="dim nowrap">（{d.roles}）</span>}</dd></div>}
+      {d.duration && <div><dt>時長</dt><dd>{d.duration}</dd></div>}
       {d.difficulty && <div><dt>難度</dt><dd class="stars">{'★'.repeat(d.difficulty)}{'☆'.repeat(5 - d.difficulty)}</dd></div>}
       {d.series && <div><dt>系列</dt><dd>{d.series}</dd></div>}
     </dl>
