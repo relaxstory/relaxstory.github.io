@@ -23,7 +23,11 @@ const guide = [
   d.readingLoad && { label: '閱讀量', value: [d.readingLoad] },
 ].filter(Boolean) as { label: string; value: string[] }[];
 const allHosts = await getCollection('hosts');
-const hosts = allHosts.filter((h) => d.hosts.includes(h.id));
+// GM＝試算表 hosts 欄、NPC＝npc_hosts 欄；同一人可兩者都有
+const hosts = allHosts
+  .filter((h) => d.hosts.includes(h.id) || d.npcHosts.includes(h.id))
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((h) => ({ h, roles: [d.hosts.includes(h.id) && 'GM', d.npcHosts.includes(h.id) && 'NPC'].filter(Boolean) as string[] }));
 ---
 <Base title={d.title} description={[d.tagline, [d.players, d.duration].filter(Boolean).join('・')].filter(Boolean).join('｜')}>
   <article class="section">
@@ -129,7 +133,18 @@ const hosts = allHosts.filter((h) => d.hosts.includes(h.id));
         {hosts.length > 0 && (
           <section class="hosts">
             <h2>主持人</h2>
-            <ul>{hosts.map((h) => <li><a href={`/hosts/#${h.id}`}>{h.data.name}</a><span>{h.data.title}</span></li>)}</ul>
+            <ul>
+              {hosts.map(({ h, roles }) => (
+                <li>
+                  <div class="host-name">
+                    <a href={`/hosts/#${h.id}`}>{h.data.name}</a>
+                    {roles.map((r) => <span class={`role-tag ${r.toLowerCase()}`}>{r}</span>)}
+                  </div>
+                  {/* 職稱只取「｜」前（例：館長）；這本的 GM／NPC 由上面的標籤表示 */}
+                  <span>{h.data.title.split('｜')[0]}</span>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
       </div>
@@ -209,7 +224,14 @@ const hosts = allHosts.filter((h) => d.hosts.includes(h.id));
 
   .hosts ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 12px; }
   .hosts li { padding: 10px 16px; border: 1px solid var(--line); border-radius: 10px; display: flex; flex-direction: column; background: var(--bg-card); }
-  .hosts li span { color: var(--text-dim); font-size: 0.85rem; }
+  .hosts li > span { color: var(--text-dim); font-size: 0.85rem; }
+  .host-name { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+  .role-tag {
+    padding: 1px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em;
+    font-family: var(--sans, inherit); line-height: 1.6;
+  }
+  .role-tag.gm { background: var(--navy); color: #f4efe5; }
+  .role-tag.npc { border: 1px solid var(--accent); color: var(--accent-text); }
   .dim { color: var(--text-dim); }
   .notes { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); max-width: 760px; }
   .notes p { color: var(--text-dim); font-size: 0.85rem; margin: 0 0 6px; }

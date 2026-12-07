@@ -22,7 +22,8 @@ const scripts = defineCollection({
     featured: z.boolean().default(false),        // 首頁精選
     status: z.enum(['上架中', '即將推出', '已下架']).default('上架中'),
     bookable: z.boolean().default(true),         // 預約系統是否開放預約此劇本
-    hosts: z.array(z.string()).default([]),
+    hosts: z.array(z.string()).default([]),     // 可擔任 GM 的主持人代號
+    npcHosts: z.array(z.string()).default([]),  // 可擔任 NPC 的主持人代號
     order: z.number().default(999),
     description: z.string().default(''),         // 故事簡介（空一行 = 分段）
     author: z.string().optional(),               // 作者

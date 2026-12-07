@@ -27,6 +27,8 @@ interface CatalogScript {
   adapted: boolean;
   difficulty: number | null;
   hosts: string[];
+  /** 這本可擔任 NPC 的主持人代號（後端更新前沒有這欄） */
+  npc_hosts?: string[];
   price: number | null;
   description: string;
   author?: string;
@@ -78,6 +80,7 @@ function toEntry(s: CatalogScript) {
     status: s.site_status === '即將推出' ? '即將推出' : '上架中',
     bookable: s.bookable,
     hosts: s.hosts,
+    npcHosts: s.npc_hosts ?? [],
     order: s.sort_order ?? 999,
     description: s.description,
     author: s.author || undefined,
