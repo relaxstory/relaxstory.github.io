@@ -7,7 +7,7 @@ style: [恐怖氛圍, 鬼怪演繹, 肢體表現]
 genres: [恐怖驚悚, 沉浸互動]
 remarkLabel: 館長評語
 remark: 專業女鬼。一般來說，看到她出現就代表事情不太妙了。
-order: 2
+order: 3
 links:
   - { label: 主持人IG, url: https://www.instagram.com/dream_catcher1002/, hidden: true }  # 先隱藏；要顯示時刪掉 hidden: true
 ---

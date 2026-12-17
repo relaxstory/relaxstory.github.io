@@ -7,9 +7,9 @@ style: [活潑外向, 歡樂互動, 氣氛帶動]
 genres: [歡樂喜劇, 互動演繹]
 remarkLabel: 館長評語
 remark: 就是個好動的小屁孩。請各位協助館長維持館內秩序。
-order: 3
+order: 2
 links:
-  - { label: 主持人IG, url: https://www.instagram.com/zhizhi.lin/, hidden: true }  # 先隱藏；要顯示時刪掉 hidden: true
+  - { label: 主持人IG, url: https://www.instagram.com/zhizhi.lin/ }
 ---
 
 充滿活力的故事參與者，喜歡熱鬧的互動，也能為現場帶來輕鬆愉快的氣氛。
