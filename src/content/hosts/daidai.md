@@ -9,7 +9,7 @@ remarkLabel: 館長評語
 remark: 專業女鬼。一般來說，看到她出現就代表事情不太妙了。
 order: 3
 links:
-  - { label: 主持人IG, url: https://www.instagram.com/dream_catcher1002/, hidden: true }  # 先隱藏；要顯示時刪掉 hidden: true
+  - { label: 主持人IG, url: https://www.instagram.com/dream_catcher1002/ }
 ---
 
 專業女鬼擔當，負責在故事裡那些最不適合有人出現的地方，恰到好處地出現。
