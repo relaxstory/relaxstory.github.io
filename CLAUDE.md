@@ -25,7 +25,7 @@ Re:LAX Story Lab（雷凱斯故事實驗室）劇本殺工作室官網。Astro �
 | 劇本 | **預約系統試算表 `scripts` 分頁**（改完按試算表選單「Re:LAX → 🔄 更新官網」，或等每日 04:13 自動更新）；網站欄位對應在 `src/lib/catalogLoader.ts` |
 | 主持人 | `src/content/hosts/*.md`（`kaike` 凱克、`daidai` 玳玳、`zhizhi` 芝芝）；新增主持人時，預約系統 `backend/src/Config.js` 的 `HOSTS` 也要加（預約表單「指定主持人」用） |
 | 劇本詳細頁的 GM／NPC 標籤 | 試算表 `scripts` 的 `hosts` 欄＝這本可當 GM 的人、`npc_hosts` 欄＝可當 NPC 的人（詳細頁的主持人職稱只顯示 `title` 中「｜」前的部分） |
-| 主持人外部連結（另開視窗的按鈕，例：凱克行程表） | 該主持人 `.md` 的 `links:` 欄位（`- { label: 名稱, url: 網址 }`） |
+| 主持人外部連結（另開視窗的按鈕，例：凱克行程表） | 該主持人 `.md` 的 `links:` 欄位（`- { label: 名稱, url: 網址 }`；加 `hidden: true` 先不顯示） |
 | 主持人頭像 | `src/assets/hosts/<主持人代號>.(jpg|png|webp)`（自動裁圓、壓縮；沒有照片顯示名字第一個字） |
 | 關於我們 | `src/content/about.md`（簡易符號標記，規則寫在檔案開頭；解析器 `src/lib/parseAbout.ts`） |
 | 首頁工作室理念 | `src/pages/index.astro` |

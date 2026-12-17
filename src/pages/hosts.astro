@@ -30,6 +30,7 @@ const rendered = await Promise.all(hosts.map(async (h) => ({
       <div class="list">
         {rendered.map(({ host, Content, scripts }) => {
           const d = host.data;
+          const links = d.links.filter((l) => !l.hidden);
           return (
             <article class="card host" id={host.id}>
               <header class="host-head">
@@ -67,9 +68,9 @@ const rendered = await Promise.all(hosts.map(async (h) => ({
                 <p class="hosted">主持劇本：{scripts.map((s, i) => <>{i > 0 && '、'}<a href={`/scripts/${s.id}/`} class="nowrap">{s.data.title}</a></>)}</p>
               )}
 
-              {d.links.length > 0 && (
+              {links.length > 0 && (
                 <p class="links">
-                  {d.links.map((l) => <a href={l.url} class="btn" target="_blank" rel="noopener">{l.label} ↗</a>)}
+                  {links.map((l) => <a href={l.url} class="btn" target="_blank" rel="noopener">{l.label} ↗</a>)}
                 </p>
               )}
             </article>

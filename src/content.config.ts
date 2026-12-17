@@ -54,7 +54,8 @@ const hosts = defineCollection({
     avatar: z.string().optional(),          // （舊用法，可不填）照片請放 src/assets/hosts/<代號>.jpg，會自動顯示
     order: z.number().default(99),          // 排序，數字小的在前
     // 外部連結（另開新視窗），例：- { label: 凱克行程表, url: https://relaxstory.github.io/kac-schedule/ }
-    links: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
+    // 加上 hidden: true 先不顯示；要顯示時刪掉 hidden: true 即可
+    links: z.array(z.object({ label: z.string(), url: z.string().url(), hidden: z.boolean().default(false) })).default([]),
   }),
 });
 
