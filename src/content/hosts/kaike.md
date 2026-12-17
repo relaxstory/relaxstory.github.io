@@ -10,6 +10,7 @@ remark: 館裡的故事可以失控，但流程最好不要。
 order: 1
 links:
   - { label: 凱克行程表, url: https://relaxstory.github.io/kac-schedule/ }
+  - { label: 主持人IG, url: https://www.instagram.com/kac_larpgm/ }
 ---
 
 相信好的主持不只是把流程帶完，而是讓每個故事都能以適合它的方式被呈現。
