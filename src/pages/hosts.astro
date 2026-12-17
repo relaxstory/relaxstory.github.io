@@ -30,7 +30,11 @@ const rendered = await Promise.all(hosts.map(async (h) => ({
       <div class="list">
         {rendered.map(({ host, Content, scripts }) => {
           const d = host.data;
-          const links = d.links.filter((l) => !l.hidden);
+          const shown = d.links.filter((l) => !l.hidden);
+          // Instagram 連結顯示成名字旁的小圖示，其他連結顯示成卡片底部的按鈕
+          const isIg = (u: string) => /instagram\.com/i.test(u);
+          const ig = shown.find((l) => isIg(l.url));
+          const links = shown.filter((l) => !isIg(l.url));
           return (
             <article class="card host" id={host.id}>
               <header class="host-head">
@@ -42,7 +46,18 @@ const rendered = await Promise.all(hosts.map(async (h) => ({
                     : <span>{d.name.slice(0, 1)}</span>}
                 </div>
                 <div>
-                  <h2>{d.name}</h2>
+                  <div class="name-row">
+                    <h2>{d.name}</h2>
+                    {ig && (
+                      <a href={ig.url} class="ig" target="_blank" rel="noopener" aria-label={`${d.name}的 Instagram`} title="Instagram">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <rect x="3" y="3" width="18" height="18" rx="5" />
+                          <circle cx="12" cy="12" r="4" />
+                          <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" stroke="none" />
+                        </svg>
+                      </a>
+                    )}
+                  </div>
                   <p class="role">{d.title}</p>
                 </div>
               </header>
@@ -96,6 +111,9 @@ const rendered = await Promise.all(hosts.map(async (h) => ({
   }
   .avatar :global(picture) { display: contents; }
   .avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .name-row { display: flex; align-items: center; gap: 16px; } /* 圖示與名字保持間距，不要緊貼 */
+  .ig { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; color: var(--accent-text); transition: color .15s, background .15s; }
+  .ig:hover { color: var(--navy); background: rgba(176, 142, 97, 0.12); }
   h2 { margin: 0; font-size: clamp(1.7rem, 5vw, 2.1rem); letter-spacing: 0.12em; }
   .role { margin: 2px 0 0; color: var(--accent-text); letter-spacing: 0.08em; font-size: 0.95rem; }
 
